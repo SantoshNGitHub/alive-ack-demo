@@ -1,0 +1,4 @@
+alive:
+  server:
+    port: 9090
+    acknowledgement-interval: 5s
